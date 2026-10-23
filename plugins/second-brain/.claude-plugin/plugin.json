@@ -1,0 +1,11 @@
+{
+  "name": "second-brain",
+  "description": "A personal knowledge store of linked, labeled notes that the agent greps instead of reads.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Daniel Kish",
+    "email": "daniel.kish@beissbarth.com"
+  },
+  "repository": "https://gitlab.beissbarth.cloud/wega2/bb_ai_marketplace",
+  "license": "UNLICENSED"
+}

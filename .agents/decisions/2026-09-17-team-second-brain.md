@@ -22,13 +22,15 @@ user, not shared, and the index design stops scaling at around 20 entries.
 | 4 | Obsidian is a viewer, not the architecture | A vault is just a folder of markdown. Per-person choice, reversible, constrains nothing. |
 | 5 | No self-hosted service | Follows from low maintenance. Rules out Outline, Trilium, hosted vector search. |
 | 6 | Work continuity is out of scope | `worklog` and `handoff` plugins already cover it. |
+| 7 | Knowledge gets in mainly through an agent, on the user's instruction; the user names the context it belongs to | The realistic case. Direct file edits stay possible but are the exception. |
+| 8 | One repo on the internal GitLab (Kepler); each person works in their own clone and pushes to it | Plain git, nothing extra to run. |
+| 9 | Staying current is a manual pull for now | Deferred; revisit once the store is in use. |
+| 10 | Merge conflicts are rare and resolved by the user with their agent | One topic per note keeps them rare. |
 
 ## Open
 
 - How knowledge gets out at the right moment (push vs pull retrieval)
-- How knowledge gets in, and by whom
-- How each machine stays current
-- Repo location, and whether it ships with a plugin
+- How the agent finds the clone and learns the read/write rules (ships with a plugin?)
 - Note structure and taxonomy
 
 ## Verified facts

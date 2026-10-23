@@ -9,6 +9,7 @@ the official catalogue, or anything else.
 | `swarm` | skill `swarm`, agents `swarm-boss`, `swarm-worker`, `swarm-checker` | Run a task through a boss/worker/checker team, with the checker verifying independently |
 | `worklog` | skills `session-logger`, `work-report`, command `worklog` | Record what a session did, then compile reports out of those logs |
 | `handoff` | skills `handoff`, `pickup` | Hand a conversation to a later session, and pick it up again |
+| `second-brain` | skill `brain`, session hook, command `brain` | A personal store of linked, labeled notes; a session loads only the label set and greps the rest |
 | `quest` | skill `quest` | One entry point for planning work - routes to `grilling` or `wayfinder` |
 | `grilling` | skill `grilling` | Stress-test a plan, decision or idea, one question at a time |
 | `wayfinder` | skill `wayfinder` | Chart an effort too big for one session as a map of decision tickets |

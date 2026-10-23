@@ -59,6 +59,12 @@
       "description": "One entry point for planning work: routes to grilling or wayfinder.",
       "version": "1.0.0",
       "source": "./plugins/quest"
+    },
+    {
+      "name": "second-brain",
+      "description": "A personal knowledge store of linked, labeled notes that the agent greps instead of reads.",
+      "version": "0.1.0",
+      "source": "./plugins/second-brain"
     }
   ]
 }

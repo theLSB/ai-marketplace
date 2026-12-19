@@ -1,0 +1,3 @@
+interface:
+  display_name: "Bargaining Friction"
+  short_description: "Find the hidden friction blocking a deal, one question at a time"

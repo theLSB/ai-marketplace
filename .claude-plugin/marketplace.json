@@ -65,6 +65,12 @@
       "description": "A personal knowledge store of linked, labeled notes that the agent greps instead of reads.",
       "version": "0.1.0",
       "source": "./plugins/second-brain"
+    },
+    {
+      "name": "bargaining-friction",
+      "description": "Diagnose what is really blocking the other side of a negotiation, through the bargaining model of conflict.",
+      "version": "0.1.0",
+      "source": "./plugins/bargaining-friction"
     }
   ]
 }

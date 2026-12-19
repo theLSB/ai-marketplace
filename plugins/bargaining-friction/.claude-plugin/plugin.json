@@ -1,0 +1,11 @@
+{
+  "name": "bargaining-friction",
+  "description": "Diagnose what is really blocking the other side of a negotiation, through the bargaining model of conflict.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Daniel Kish",
+    "email": "daniel.kish@beissbarth.com"
+  },
+  "repository": "https://github.com/theLSB/ai-marketplace",
+  "license": "UNLICENSED"
+}

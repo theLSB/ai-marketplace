@@ -88,8 +88,9 @@ Then play it back in a few lines, and include the two things the lens rests on:
 
 List every friction that the description already gives some evidence for, **for each side**,
 with that evidence, and rate each one: **leading**, **possible**, or **unlikely**. Start
-with all of them possible unless the description says otherwise. Show the board to the
-user:
+with all of them possible unless the description says otherwise. Keep **leading** for at
+most two frictions per side; if more seem to lead, decide which one is the **main block** and
+mark it, so the ranking still says something. Show the board to the user:
 
 ```
 🔎 Hypothesis board
@@ -118,6 +119,9 @@ the timing of changes - not about the other side's motives directly. The user ca
 motives; that is the point of the exercise. For the user's own side, you may ask about
 motives and limits directly - but also ask what the other side could have *seen* of them,
 because that is all the other side has to go on.
+
+One question means one question: a single thing to answer, not a question with a second one
+attached by "and".
 
 Format each question like so:
 
@@ -208,6 +212,7 @@ it: a markdown file in the working folder, or a block for the user to copy. It h
 ## Dropped          - suspicions tested and ruled out, and why
 ## Asked at table   - the questions sent with the user, waiting for answers
 ## Offers in play   - what has been proposed by whom, and how it was received
+## Log              - one line per round: date, what was learned, what moved on the board
 ```
 
 ### 6. Resuming a case

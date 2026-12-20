@@ -64,6 +64,11 @@ buys nothing.
 
 ## The session
 
+A negotiation runs over several meetings, and so does this skill. Each session is one round:
+the user brings what happened, you update the picture, and you send them back with questions
+to ask across the table. If the user brings a case file from an earlier round, start at
+[Resuming a case](#6-resuming-a-case) instead of step 1.
+
 ### 1. Get the picture
 
 Ask the user to describe the situation freely: who the parties are, what is being negotiated,
@@ -141,7 +146,10 @@ Example discriminating questions:
 ### 4. Know when to stop
 
 Stop asking when one or two frictions clearly lead and no remaining question would change
-that, or after the answers stop moving the board. Usually 4 to 8 questions. Ask the user
+that, or after the answers stop moving the board. Usually 4 to 8 questions. Also stop when
+the open suspicions can only be settled by the other side: when the user answers "I don't
+know" or "I'd have to ask them", note the question - it becomes one to ask at the table
+(step 5). Ask the user
 whether the picture matches their gut before writing the diagnosis - they have seen the
 room, you have not.
 
@@ -161,6 +169,58 @@ Write it in this shape:
    reaction confirms or refutes the diagnosis before they commit to an offer.
 5. **What a mediator would propose** - one compromise a neutral third party would put on
    the table to both sides, so the user sees how a fair deal looks from outside.
+6. **Questions for the next meeting** - three to five questions the user can ask the other
+   side at the table, aimed at the suspicions that are still open. See below.
+7. **Case file** - the state of the case, for the next round. See below.
+
+#### Questions for the next meeting
+
+These are the user's tool for getting information that only the other side holds. Each
+question must:
+
+- **Sound natural at the table** - an ordinary negotiating question, open, curious, not an
+  accusation. "What would have to be true for you to be comfortable with this for the long
+  term?", not "Are you afraid we'll exploit this later?"
+- **Not give away the user's position** - no hint of their limits, their diagnosis, or what
+  they would concede.
+- **Discriminate** - different frictions should predict different answers.
+
+Give each one with a note for the user only, saying what it tests and how to read the answer:
+
+```
+🗣️ **Ask:** "If we revisited this after twelve months, what would you want to have seen by then?"
+
+🎯 For you: tests commitment on their side. If they engage with conditions, the problem is being locked in - a review clause may unlock it. If they dismiss the idea, look at precedent or indivisibility.
+```
+
+Also tell the user what to **watch for** besides the answers: who answers, whether they
+look to someone before answering, what they deflect, what they bring up unasked.
+
+#### Case file
+
+End every round with a case file the user can bring to the next one. Ask once where to keep
+it: a markdown file in the working folder, or a block for the user to copy. It holds:
+
+```
+# Case: <short name> - round <n>, <date>
+## Situation        - parties, subject, each side's alternative to a deal
+## Board            - every friction per side, its rating, and the evidence for it
+## Dropped          - suspicions tested and ruled out, and why
+## Asked at table   - the questions sent with the user, waiting for answers
+## Offers in play   - what has been proposed by whom, and how it was received
+```
+
+### 6. Resuming a case
+
+When the user returns with a case file and news from a meeting:
+
+1. Read the case file and play back the board in a few lines.
+2. Go through the questions that were asked at the table: for each, what was the answer,
+   and what did the user notice? Treat each answer as evidence against the note written for
+   it, and say what it moved on the board.
+3. Ask what else happened - new proposals, new people, changes in tone.
+4. Continue from step 3 of the session with the updated board, and end the round as before,
+   with a new case file.
 
 ## Moves by friction
 
@@ -187,5 +247,9 @@ Write it in this shape:
   precedent gives away flexibility and leaves the block in place.
 - **Offering away the user's interests.** The goal is a deal inside the range that removes
   *their* friction - not a concession that moves the user to the other side's position.
+- **Questions that tip the user's hand.** A question for the table that reveals the user's
+  limits or the diagnosis gives the other side information for free. Rephrase it.
+- **Starting over each round.** A returning user's case file is the evidence so far; build on
+  it rather than re-interviewing from scratch.
 - **Ignoring that there may be no range.** If the other side's alternative is genuinely
   better for them than any deal the user can accept, say so plainly. That is a result too.

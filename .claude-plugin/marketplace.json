@@ -68,8 +68,8 @@
     },
     {
       "name": "bargaining-friction",
-      "description": "Diagnose what is really blocking the other side of a negotiation, through the bargaining model of conflict.",
-      "version": "0.1.0",
+      "description": "Mediate a stuck negotiation: diagnose the hidden frictions on both sides through the bargaining model of conflict.",
+      "version": "0.2.0",
       "source": "./plugins/bargaining-friction"
     }
   ]

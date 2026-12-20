@@ -16,7 +16,7 @@ the official catalogue, or anything else.
 | `domain-modeling` | skill `domain-modeling` | Build and sharpen a project's domain model |
 | `research` | skill `research` | Investigate against primary sources and capture the findings in the repo |
 | `prototype` | skill `prototype` | Build a throwaway prototype to answer a design question |
-| `bargaining-friction` | skill `bargaining-friction` | Interview-driven diagnosis of what really blocks the other side of a negotiation (information, commitment, indivisibility) |
+| `bargaining-friction` | skill `bargaining-friction` | Mediator-style interview that diagnoses the hidden frictions blocking a negotiation, on both sides (information, commitment, indivisibility) |
 
 The last five come from [`mattpocock/skills`](https://github.com/mattpocock/skills); see
 [Vendored skills](#vendored-skills).
